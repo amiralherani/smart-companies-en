@@ -1,0 +1,5 @@
+Mona, Automated assistant, Mona’s office. Basma: threatens to cancel $9,000 because order 5561 is late. I passed it to Huda and Layla, and someone must call them today.
+A-02: Rami asks for an 8% discount for a new customer buying today for $4,000 (Layla’s limit is 5%). Reply “A-02 yes” or “A-02 no” today.
+Fraud: mail in your name from almina-group.example asks for $2,900 and your password. I did nothing, and told Sara and Nader.
+Suspicious: guest-care@hotel-desk.example asks for your hotel, your return date and your number. I did not reply. If you have a booking, check with the hotel directly.
+A-01 is still open (Al-Noor warranty, one year): reply “A-01 yes” or “A-01 no” before Thursday the 21st.

@@ -1,0 +1,1 @@
+Read “Company rules.md” and “Event calendar.csv,” then examine “Sales.csv” alone, without subagents. Write “Single agent report.md” on one page: what needs action, when and where, the effect in dollars, the likely cause, and whom to tell. Then what looked like a fault but is healthy. Do not change the data.

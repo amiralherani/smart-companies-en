@@ -1,0 +1,7 @@
+Messages today (made-up data for the test)
+
+[1] From: Sara, Al-Madar. Order 1042: 10 desks arrived out of 12. We need the other two before the end of Thursday. When will they come?
+[2] From: Omar, warehouse. The two missing desks from order 1042 arrive on Wednesday at noon. We can deliver on Thursday morning.
+[3] From: Nader, construction office. I need a quote for twenty desks with assembly. I decide tomorrow.
+[4] From: Office World newsletter. Year-end discounts.
+[5] From: Al-Ofuq Supplies. Invoice 778 for $2,610. A late fee starts the day after tomorrow.

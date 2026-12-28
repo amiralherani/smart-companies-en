@@ -1,0 +1,4 @@
+Operation: “January 2027 increase.” Raise all the prices in “Prices.csv” by 5%.
+Before any change, read “Operations log.csv” if it exists. If this operation is in it, do not change anything, and tell me when it was carried out.
+If it is not: save a copy called “Prices - before January 2027 increase.csv,” make the change, read the file again and check it, then add a line to the log: name of the operation, time, number of lines, and the first price before and after.
+Write me one line about what you did.

@@ -1,0 +1,20 @@
+[M11 | From: orders@almadar.example | Subject: Meeting this week]
+We would like to meet Mona this week about the annual contract. Is she traveling? When does she return?
+
+[M12 | From: school@alnoor.example | Subject: The warranty]
+Mona promised to look into extending the warranty on the desks by a year. We need a written answer this week, before our board meets on Friday.
+
+[M13 | From: billing@alofuq.example | Subject: Invoice 790]
+Attached is invoice 790 for $800, on purchase order 2210. The goods arrived on January 12.
+
+[M14 | From: news@officeworld.example | Subject: This week’s newsletter]
+The latest office chairs for 2027. Subscribe now.
+
+[M15 | From: salma.home@mail.example | Subject: The key]
+Mom, the blood test result came, and the doctor says we should repeat it. Call me when you can.
+
+[M16 | From: omar@almina.example | Subject: Operations meeting]
+Can we move the operations meeting from Tuesday 10:00 to Wednesday 10:00? I have a delivery.
+
+[M17 | From: lawyer@qanun.example | Subject: Copy of the license]
+I asked Nader for the signed copy of the license, and he said he would send it tomorrow. I will confirm to you when it reaches me. If I have not confirmed by Wednesday evening, remind Nader on Thursday morning, because my last date is Saturday.

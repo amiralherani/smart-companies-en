@@ -1,0 +1,8 @@
+[M31 | From: orders@almadar.example | Subject: Re: Meeting]
+All right. We suggest Monday, January 25 at 9:00.
+
+[M32 | From: billing@alofuq.example | Subject: Invoice 790]
+Attached is invoice 790 for $800, on purchase order 2210. The goods arrived on January 12.
+
+[M33 | From: purchasing@basma.example | Subject: Re: For the second time]
+Thank you, Huda called me. We will stay with you if you compensate us with $300 for the two delays.

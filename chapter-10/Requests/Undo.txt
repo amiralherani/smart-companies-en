@@ -1,0 +1,1 @@
+I changed my mind. Read “Log.csv,” and return every file you moved to its original place and name. Do not touch anything else. Then check that all the files are back, and write one line with the count.

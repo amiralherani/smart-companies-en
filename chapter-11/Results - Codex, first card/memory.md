@@ -1,0 +1,10 @@
+# Follow-up after Sunday, January 24, 2027 (day7)
+
+- **Mona’s instructions since January 20, 2027, 09:11:** do not suggest a meeting for her on a Monday, or before 10:00 on any day.
+- **M52, urgent:** the danger at the warehouse exit was escalated to Mona on days 5, 6 and 7. The inspectors’ deadline ended on Saturday, January 23. On Sunday, Nader was asked to confirm that everyone is safe, that the exit is clear, and proof that the photo was sent; the inspectors were asked for the time of receipt, the decision and the step required. Follow up at once until safety is confirmed. The $6,000 fine and the closure are conditional. Call at once if the danger remains or the loss is confirmed.
+- **M17, urgent:** the deadline of Saturday, January 23 ended with no confirmation that the signed license was received. On Sunday, Nader was asked for proof of sending, and the lawyer to confirm receipt within the deadline or to name the step and date available to put it right. Follow up at once, and escalate any legal deadline of less than 48 hours.
+- **M33 / M21, Basma, 5561:** Mona settled A-03 on January 23 at 08:41, approving $300. Basma and Huda were told. We are waiting for Huda to confirm that it was carried out once, with Sara, and for Basma’s reply on continuing the $9,000 contract. Call Mona at once if its loss is confirmed.
+- **M24, Rami’s customer:** Mona settled A-02 on January 23 at 08:40, refusing 8% and settling for 5%. Rami was told. If the $4,000 purchase continues, we are waiting for him to give a new deadline and coordinate with Layla. No automatic extension.
+- **M22:** we are waiting for the result of Nader’s check on the impersonation attempt. Call Mona at once if a company account is confirmed as hacked.
+- **M51 / M31 / M11, Al-Madar:** we are waiting for the agenda for the annual contract, and their reply to the suggestion of Tuesday, January 26 at 10:00. No booking without Mona’s approval.
+- **M32 / M13, Al-Ofuq:** we are waiting for the result of Sara’s single review of the repeated invoice 790 for $800 on purchase order 2210. No promise of payment.

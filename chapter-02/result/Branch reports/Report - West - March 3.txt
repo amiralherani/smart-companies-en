@@ -1,0 +1,5 @@
+Branch: West
+Week: March 3-9
+Sales: $15,000
+Complaints: 4
+Shortages: none

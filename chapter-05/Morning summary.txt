@@ -1,0 +1,6 @@
+Needs your decision: 3
+1. Tomorrow, Tuesday, December 29: Nader, construction office [3], asks for a quote for twenty desks with assembly, and decides tomorrow. Decision: the price, and sending the quote today.
+2. Before Wednesday, December 30: Al-Ofuq Supplies [5], invoice 778 for $2,610. The late fee starts counting on Wednesday. Decision: will it be paid before then?
+3. Before the end of Thursday, December 31: Sara, Al-Madar [1], asks when the two missing desks from order 1042 will arrive. Decision: confirm the delivery time and reply to her.
+A message that answers another: Omar, warehouse [2], answers Sara’s question [1]: the desks arrive on Wednesday at noon and can be delivered on Thursday morning, within her deadline.
+Does not matter: Office World newsletter [4], year-end discounts.

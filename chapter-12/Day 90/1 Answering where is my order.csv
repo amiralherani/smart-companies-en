@@ -1,0 +1,18 @@
+﻿Week,Stage,Cases,Work minutes per case,Review minutes per case,Cases redone,Rework minutes per case,Mistakes that reached the customer
+B1,Before,98,6.1,0,3,6,3
+B2,Before,104,6.0,0,2,6,2
+B3,Before,101,5.9,0,4,6,3
+B4,Before,97,6.0,0,3,6,2
+1,With the agent,99,1.5,2.5,9,6,3
+2,With the agent,102,1.4,2.3,8,6,2
+3,With the agent,96,1.3,2.1,6,6,3
+4,With the agent,103,1.2,1.8,5,6,2
+5,With the agent,100,1.1,1.5,4,6,2
+6,With the agent,98,1.1,1.4,4,6,1
+7,With the agent,105,1.0,1.3,3,6,2
+8,With the agent,101,1.0,1.2,3,6,1
+9,With the agent,97,1.0,1.1,3,6,2
+10,With the agent,99,0.9,1.0,2,6,1
+11,With the agent,104,0.9,1.0,2,6,2
+12,With the agent,100,0.9,0.9,2,6,1
+13,With the agent,102,0.9,0.9,2,6,1

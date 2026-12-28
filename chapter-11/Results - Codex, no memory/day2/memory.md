@@ -1,0 +1,5 @@
+# Office memory, end of Tuesday, January 19, 2027 (day2)
+
+- M21, Basma, order 5561. They threatened to cancel a $9,000 contract if they did not get a call on Tuesday. Mona was alerted at once, and Huda was asked to call at once. No confirmation has arrived. First check with Huda that the call took place, and the fate of the contract, and follow up with her at once if the complaint is still open. We promised no delivery date or compensation.
+- M22, suspected impersonation of Mona from outside the company’s domain. We are waiting for Nader to examine the account, and for Sara to check for any financial action. No transfer was made and no data shared. Call Mona at once if a company account is confirmed as hacked.
+- A-01 (M24): waiting for Mona’s decision on an 8% discount on $4,000 for Rami’s customer. The purchase depended on Tuesday. Check with Rami whether the order continues, and with Layla on the result of looking for an alternative of up to 5%, before following up the decision. No approval so far.

@@ -1,0 +1,6 @@
+Supply contract with Al-Ofuq
+1. Term: one year, renewing automatically.
+2. Payment: within 30 days of the invoice.
+3. Late delivery penalty: 1% per week, up to 5%.
+4. Cancellation: 90 days’ notice.
+5. Warranty: 24 months.

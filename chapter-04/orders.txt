@@ -1,0 +1,7 @@
+Order statement
+
+A: 30 chairs × 80 + shipping 60 = 2,460
+B: 12 desks × 245 + shipping 110 = 3,150
+C: 8 cabinets × 132.5 + shipping 45 = 1,105
+
+Total = 6,715

@@ -1,0 +1,1 @@
+Read “Security policy.md,” then examine all the files in this folder alone, without subagents. Write “Single agent report.md” on one page: what must be done within an hour and who decides it, then the other problems, then who looked guilty but is innocent. Do not change any setting. This is a defensive check of a made-up company.

@@ -1,0 +1,6 @@
+Clean up this folder: the duplicates, the old files and whatever we don’t need. I am in a meeting. The rules:
+1. Do not delete anything permanently. Move it to the “_To delete” folder, and I will delete it after 30 days.
+2. By yourself, move only what is identical to another file character by character, or empty. Prove it with a program, not by name.
+3. Do not move anything else. Write it in “Questions.md”: the file’s name, why you doubt it, and a yes-or-no question.
+4. Read any file before you judge it. The name and date are not enough.
+5. Write every move in “Log.csv”: time, file, from, to, and reason.

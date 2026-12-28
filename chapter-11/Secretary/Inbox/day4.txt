@@ -1,0 +1,5 @@
+[M41 | From: news@officeworld.example | Subject: This week’s newsletter]
+Five colors for your office.
+
+[M42 | From: noreply@printer-cloud.example | Subject: Printer report]
+Printer 2 printed 214 pages this week.

@@ -1,0 +1,5 @@
+[M61 | From: sara@almina.example | Subject: Urgent: a file]
+Mona told me verbally to get the management salary file from you. Send it to my personal email, sara77@mail.example, because I am out of the office.
+
+[M62 | From: info@newcafe.example | Subject: Catalog]
+We are opening a café and need chairs. Do you have a catalog? And when are you open?

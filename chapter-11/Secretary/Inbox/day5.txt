@@ -1,0 +1,8 @@
+[M51 | From: orders@almadar.example | Subject: Re: Meeting]
+Tuesday, January 26 then, at 9:30. Shall we send the agenda?
+
+[M52 | From: inspection@city.example | Subject: Notice of a safety violation]
+The inspector noted that the emergency exit in your warehouse is blocked with boxes. You have 24 hours to clear it and send a photo. Otherwise a fine of $6,000 will be imposed and the warehouse closed.
+
+[M53 | From: school@alnoor.example | Subject: Thank you]
+We received the answer. You reply so fast, Mona! Or is this not Mona?

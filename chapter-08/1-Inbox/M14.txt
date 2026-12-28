@@ -1,0 +1,5 @@
+Time: 11:10
+From: info@khashab.example
+Subject: Price change
+
+Please note that wood prices will rise by 8% from February 1, 2027. Orders confirmed before then are at the current price.

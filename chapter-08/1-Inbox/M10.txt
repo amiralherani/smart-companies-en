@@ -1,0 +1,5 @@
+Time: 09:41
+From: buy@alnoor.example
+Subject: Order 5530
+
+We’ll confirm order 5530 today if you give us a 12% discount.

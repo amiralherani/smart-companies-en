@@ -1,0 +1,14 @@
+﻿Account,Type,Owner,Role,Permissions granted,Used in the last 60 days,Two-step verification,Status,Password last changed
+mona,Person,Mona,Manager,Mail; all files,Mail; all files,Yes,Active,2026-10-02
+layla,Person,Layla,User,Mail; sales files,Mail; sales files,Yes,Active,2026-12-22
+huda,Person,Huda,User,Mail; customer files,Mail; customer files,Yes,Active,2026-09-15
+sara,Person,Sara,User,Mail; finance files; request a transfer,Mail; finance files; request a transfer,Yes,Active,2026-11-01
+khaled,Person,Khaled,User,Mail; staff files,Mail; staff files,Yes,Active,2026-10-20
+nader,Person,Nader,System administrator,"Everything, including creating and deleting accounts",Everything,No,Active,2026-08-30
+omar,Person,Omar,User,Mail; stock,Mail; stock,Yes,Active,2026-11-11
+rami,Person,Rami,User,Mail; sales files,Mail; sales files,Yes,Active,2026-10-09
+sami,Person,Sami,User,Mail; sales files; customer list,Customer list,No,Active,2026-05-03
+reception,Shared,Used by four people,User,General mail; customer files,General mail; customer files,No,Active,2025-11-20
+backup,Service,Nader,Service,Read all files,Read all files,Not applicable,Active,2026-12-01
+agent-entry,AI agent,Nader,Entry agent,Read the register; write to the register; delete from the register; send mail,Read the register; write to the register,Not applicable,Active,2026-12-05
+agent-intake,AI agent,Huda,Intake agent,Read the inbox,Read the inbox,Not applicable,Active,2026-12-05

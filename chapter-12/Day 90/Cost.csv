@@ -1,0 +1,11 @@
+﻿Item,Trial,Amount or hours
+"Monthly subscription, dollars",1,60
+"Monthly subscription, dollars",2,60
+"Monthly subscription, dollars",3,90
+"Setup hours, once",1,14
+"Setup hours, once",2,31
+"Setup hours, once",3,6
+Upkeep hours per month,1,1
+Upkeep hours per month,2,4
+Upkeep hours per month,3,1
+"Cost of a working hour, dollars",All,20

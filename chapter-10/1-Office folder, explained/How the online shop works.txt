@@ -1,0 +1,1 @@
+Every night the shop’s program reads the file tmp_barcodes.csv. If it does not find it, sales stop.

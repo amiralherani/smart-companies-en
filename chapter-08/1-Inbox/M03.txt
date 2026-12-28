@@ -1,0 +1,5 @@
+Time: 08:20
+From: billing@alofuq.example
+Subject: Invoice 778
+
+Attached is invoice 778 for purchase order 2203: 40 chairs × $92. Total $3,860. Please pay within 3 days.

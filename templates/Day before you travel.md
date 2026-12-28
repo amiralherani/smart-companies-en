@@ -1,0 +1,12 @@
+# The day before you travel
+- [ ] The team knows that an automated assistant will reply, and what its signature is.
+- [ ] Each kind of decision has a person’s name and phone number.
+- [ ] The deputy knows what they can decide, and has tried it once.
+- [ ] Your mail’s automatic reply does not say where you are, or exactly when you return.
+- [ ] The approval policy from Chapter 10 is in its folder.
+- [ ] From your phone you approved once and refused once, and both arrived.
+- [ ] Notifications are on in the tool’s app, and you have tested them.
+- [ ] At least one colleague knows how to stop it, and has tried.
+- [ ] It has no password, and cannot pay.
+- [ ] You checked your tool’s rule on absence: some pause tasks if you are away for a long time.
+- [ ] The time to stop it is written down: the day you return, at 9:00.

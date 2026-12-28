@@ -1,0 +1,5 @@
+Time: 08:05
+From: orders@almadar.example
+Subject: Price request
+
+Good morning, we need a quote for 20 desks and 20 chairs, delivery on January 14. Al-Madar.

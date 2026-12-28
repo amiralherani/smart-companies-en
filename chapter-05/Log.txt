@@ -1,0 +1,5 @@
+2026-12-28 13:26 | Message 1 | Sara, Al-Madar: asks when the two missing desks from order 1042 will arrive; deadline end of Thursday. Needs a decision.
+2026-12-28 13:26 | Message 2 | Omar, warehouse: answers message 1. Arrival Wednesday at noon, delivery possible Thursday morning.
+2026-12-28 13:26 | Message 3 | Nader, construction office: asks for a quote for twenty desks with assembly, and decides tomorrow (Dec 29). Needs a decision.
+2026-12-28 13:26 | Message 4 | Office World newsletter: year-end discounts. Does not matter.
+2026-12-28 13:26 | Message 5 | Al-Ofuq Supplies: invoice 778 for $2,610; the late fee starts the day after tomorrow (Dec 30). Needs a decision.

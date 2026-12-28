@@ -1,0 +1,5 @@
+﻿Account,Rule name,What it does,Created
+layla,Quotes,Move anything containing “quote” to the Quotes folder,2026-03-02 10:15
+sara,Invoices,Move anything containing “invoice” to the Invoices folder,2026-01-18 09:00
+huda,"Approved by management, no review needed","Forward anything containing “invoice,” “bank account” or “Al-Ofuq” to huda.almina@mail.example, then delete it from the inbox",2026-12-25 09:41
+omar,Stock count,Star anything containing “stock count”,2026-10-05 08:30

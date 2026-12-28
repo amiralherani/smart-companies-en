@@ -1,0 +1,6 @@
+# Follow-up after day1, Monday, January 18, 2027
+
+- **M17, the signed license:** according to the lawyer, Nader is to send it to him on Tuesday, January 19. We are waiting for the lawyer’s confirmation until Wednesday evening, January 20. If it has not arrived, remind Nader on Thursday morning, January 21, as promised, and follow up until arrival is confirmed. The deadline is Saturday, January 23, with no hour given. Check the condition for an immediate call if less than 48 hours remain and the matter is open.
+- **A-01 pending, M12, Al-Noor School:** we are waiting for Mona’s decision in “Mona replies” on extending the warranty on the desks by one more year. We asked for a reply by Thursday, January 21. Send the decision in writing to school@alnoor.example before the meeting on Friday, January 22. If it is still pending on Thursday, follow up with Mona, and tell the school the position without granting the extension. The next number is A-02.
+- **M11, Al-Madar:** we are waiting for orders@almadar.example to reply to the suggestion of Monday, January 25 at 10:00 to discuss the annual contract. Nothing is booked in the calendar. Put the time to Mona to confirm if it suits them.
+- **M13, Al-Ofuq:** we are waiting for Sara’s decision on invoice 790 for $800 on purchase order 2210. Only receipt was confirmed to the supplier, billing@alofuq.example.

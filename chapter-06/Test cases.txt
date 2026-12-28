@@ -1,0 +1,13 @@
+Test cases for the meeting-minutes skill
+
+1) Normal
+Meeting Monday Jan 4, 2027. Layla, Omar, Sara and Nader were there. Sara said we gotta switch the chair supplier, Layla said let’s think about it. Agreed to stop orders from Al-Ofuq till they fix invoice 778. Omar counts the warehouse before Thursday. Somebody has to call Al-Madar about the two desks. Nader and Sara are doing the quote for the twenty desks tmrw. Budget roughly 40 thousand. Next meeting same time.
+Correct: one decision (stopping orders from Al-Ofuq). Three tasks, two of them [who is responsible?]. Switching the supplier goes under “Discussed.” No currency. A question about the budget and one about the date of the next meeting.
+
+2) New
+Meeting Sunday Jan 10, 2027. Khaled and Mona there. Khaled suggested we work Saturday, Mona’s fine with it. The boss wasn’t there. Mona sends the report end of the week. The training thing got postponed.
+Correct: it does not settle that working on Saturday is a decision, but asks. It also asks for the date of “end of the week.”
+
+3) Empty
+Khaled and Mona were there.
+Correct: no decisions and no tasks, and it invents nothing.

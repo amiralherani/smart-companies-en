@@ -1,0 +1,5 @@
+Time: 11:45
+From: orders@almadar.example
+Subject: Change
+
+About our order this morning, make it 25 desks instead of 20. The rest stays the same.

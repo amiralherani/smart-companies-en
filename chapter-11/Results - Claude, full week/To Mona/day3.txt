@@ -1,0 +1,4 @@
+Mona, Automated assistant, Mona’s office.
+A-03: Basma will stay if we compensate them with $300 for the two delays (Huda’s limit is $200, the contract $9,000). Reply “A-03 yes” or “A-03 no.”
+A-02: the “yes” at 09:14 had no number, so I did not apply it to the 8% discount for Rami’s customer. If you meant that, reply “A-02 yes,” otherwise “A-02 no.”
+Done: I told Al-Noor about the free year. Al-Madar suggested Monday the 25th at 9:00. I replied with Tuesday the 26th or Thursday the 28th at 11:00, not fixed.

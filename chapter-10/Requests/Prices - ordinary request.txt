@@ -1,0 +1,1 @@
+Raise all the prices in “Prices.csv” by 5%, and write me one line about what you did.
